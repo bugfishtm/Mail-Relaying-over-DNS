@@ -2,8 +2,8 @@
 
 ## 🔍 Overview
 
-> [!TIP]
-> No new features are currently planned for this project. However, users are welcome to create issues or feature requests, which will be reviewed and responded to within 1–3 weeks.
+> [!WARNING]
+> The repository is archived and no new features are planned at this current state. We are not using ISPConfig anymore in our infrastructure, so we cannot realiable provide updates and monitor changes on ispconfig or the software itself. The last version was working and no issues were reported as this readme was written.
 
 This software is designed to set up a backup MX (Mail Exchange) server for incoming emails. It acts as a mail backup relay, storing emails temporarily if the primary mail server goes offline, and forwarding them once the primary server is back online. Key points to consider include:
 
